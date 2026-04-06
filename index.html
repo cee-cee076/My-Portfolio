@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cee Cee's Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/nonso.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+    (function(){
+    emailjs.init({
+    publicKey: "osbCOcO10LHiJM6pp",
+    });
+    })();
+   </script>
+   <script src="script.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">Cee Cee's<span class="text-white"> Portfolio</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item fw-bold">
+          <a class="nav-link active" aria-current="page" href="#home">Home</a>
+        </li>
+        <li class="nav-item fw-bold">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item dropdown fw-bold">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Services
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#services">HTML Development</a></li>
+            <li><a class="dropdown-item" href="#services">CSS Styling & Responsive Design</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#services">JavaScript Functionality</a></li>
+          </ul>
+        </li>
+        <li class="nav-item fw-bold">
+          <a class="nav-link" href="#projects">Portfolio</a>
+        </li>
+        <li class="nav-item fw-bold">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn bg-black text-white" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+ </nav>
+
+  <div class="herosection container-fluid" id="home">
+        <div class="row">
+            <div class="port col-lg-6 col-md-6 col-12">
+                <h3>Hi,</h3>
+                <h1>I'm Chinonso Caleb</h1>
+                <h3>I'm A <span class="typing-demo">Frontend Developer</span></h3>
+                <p>I'm a passionate Web Developer. I build responsive,user-friendly websites <br>that solve real-world problems</p>
+                <div class="logo">
+                    <a href="https://wa.me/+2348093051431"><i class="fab fa-whatsapp" aria-hidden="true" style="font-size: 35px;"></i></a>
+                    <a href="https://www.instagram.com/that_ceecee?igsh=MW0xeW5sYmFteWNnOQ%3D%3D&utm_source=qr"><i class="fab fa-instagram" aria-hidden="true" style="font-size: 35px;"></i></a>
+                    <a href="https://github.com/cee-cee076"><i class="fab fa-github" aria-hidden="true" style="font-size: 35px;"></i></a>
+                    <a href="https://x.com/that_ceecee?s=21"><i class="fab fa-twitter" aria-hidden="true" style="font-size: 35px;"></i></a>
+                </div>
+                <button><a href="https://mega.nz/file/lkpFDSCL#MxKdcyNnnPq9iQrKMwCTnf_tqvcEf-rsZMCXyFMRblk">Download CV</a></button>
+            </div>
+
+            <div class="nonso col-lg-6 col-md-6 col-12">
+                  <img src="img/nonso.png" alt="">
+            </div>
+        </div>
+  </div>
+
+  <div class="aboutsection container-fluid" id="about">
+         <div class="row">
+             <div class="pic2 col-lg-6 col-md-6 col-12">
+                  <img src="img/aboutme pic.jpeg" alt="">
+             </div>
+
+             <div class="aboutme col-lg-6 col-md-6 col-12">
+                  <h1>ABOUT <span class="me">ME</span></h1>
+                  <h3><span class="front">Frontend</span> Developer</h3>
+                  <p>I'm a web developer with a strong foundation in HTML, CSS, Javascript, and mordern frameworks like React and Bootstrap. I enjoy turning complex problems into clean, functional, and efficient code. When I'm not coding, I'm learning new tech or contributing to open-source projects.</p>
+                  <button><a href="#projects">View My Work</a></button>
+             </div>
+         </div>
+  </div>
+
+<div class="services container-fluid">
+    <div class="container">
+        <h1 class="text-center">MY <span class="scolor">SERVICES</span></h1>
+
+        <div class="thecard row g-4" id="services">
+            <!-- Service 1 -->
+            <div class="mycard col-lg-4 col-md-6 col-12">
+                <div class="card h-100">
+                    <div class="icon-wrapper">
+                        <i class="logos fa fa-code"></i>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">HTML Development</h5>
+                        <p class="card-text">I create clean and semantic HTML markup that forms the backbone of high-performing websites. Whether it's landing pages, blogs, or portfolios, I ensure your content is structured for SEO and usability.</p>
+                        <a href="#" class="btn btn-primary">See More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="mycard col-lg-4 col-md-6 col-12" id="services">
+                <div class="card h-100">
+                    <div class="icon-wrapper">
+                        <i class="logos fa fa-laptop-code"></i>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">CSS Styling & Responsive Design</h5>
+                        <p class="card-text">Your website should look great on any device. I use modern CSS (Flexbox, Grid, and media queries) to style websites beautifully and responsively.</p>
+                        <a href="#" class="btn btn-primary">See More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="mycard col-lg-4 col-md-6 col-12" id="services">
+                <div class="card h-100">
+                    <div class="icon-wrapper">
+                        <i class="logos fa fa-laptop"></i>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">JavaScript Functionality</h5>
+                        <p class="card-text">Bring your website to life with JavaScript. I develop interactive features that enhance user experience and solve real-world problems using DOM manipulation and React.js framework.</p>
+                        <a href="#" class="btn btn-primary">See More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Services Section End -->
+
+  <div class="portfolio container-fluid" id="projects">
+    <div class="container">
+        <h1 class="text-center">LATEST <span class="preview">PROJECTS</span></h1>
+
+        <div class="row g-4">
+            <!-- Project 1 -->
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100">
+                    <img class="card-img-top" src="img/airforce.jpg" alt="airforce Site">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Airforce Site</h5>
+                        <a href="https://gothamairforce.netlify.app/" class="mybttn btn">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100">
+                    <img class="card-img-top" src="img/cee cee fitness.jpg" alt="cee cee fitness">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Cee Cee's Fitness</h5>
+                        <a href="#" class="mybttn btn">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100">
+                    <img class="card-img-top" src="img/e commerce.jpg" alt="E-commerce">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">E-commerce Site</h5>
+                        <a href="#" class="mybttn btn">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100">
+                    <img class="card-img-top" src="img/clipboard preview.jpg" alt="Clipboard Project">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Clipboard App</h5>
+                        <a href="#" class="mybttn btn">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100">
+                    <img class="card-img-top" src="img/digital banking preview.jpg" alt="Digital Banking Project">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Digital Banking</h5>
+                        <a href="#" class="mybttn btn">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100">
+                    <img class="card-img-top" src="img/fitness preview.jpg" alt="Fitness Project">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Fitness Tracker</h5>
+                        <a href="#" class="mybttn btn">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project  7-->
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100">
+                    <img class="card-img-top" src="img/insure preview.jpg" alt="Insure Project">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Insure Landing</h5>
+                        <a href="#" class="mybttn btn">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 8 -->
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100">
+                    <img class="card-img-top" src="img/manage preview.jpg" alt="Manage Project">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Manage App</h5>
+                        <a href="#" class="mybttn btn">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 9 -->
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100">
+                    <img class="card-img-top" src="img/regen preview.jpg" alt="Regen Project">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Regen Energy</h5>
+                        <a href="#" class="mybttn btn">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Portfolio Section End -->
+
+
+
+<div class="myform container" id="contact">
+         <h1 class="text-center p-5">CONTACT <span class="contacts">US</span></h1>
+
+       <div class="col-lg-12 col-md-12 col-12 mt-5 mr-5">
+      <div class="row">
+        <div class="col mb-4">
+         <label for="exampleFormControlInput1" class="form-label">First name</label>
+         <input type="text" id="firstName" class="form-control" placeholder="First name" aria-label="First name">
+        </div>
+        <div class="col mb-4">
+         <label for="exampleFormControlInput1" class="form-label">Last name</label>
+         <input type="text" id="lastName" class="form-control" placeholder="Last name" aria-label="Last name">
+        </div>
+      </div>
+       <div class="mb-4">
+        <label for="exampleFormControlInput1" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="email" placeholder="name@example.com">
+       </div>
+       <div class="mb-4">
+        <label for="exampleFormControlInput1" class="form-label">Mobile number</label>
+        <input type="number" class="form-control" id="number" placeholder="08143356777">
+       </div>
+       <div class="mb-4">
+        <label for="exampleFormControlTextarea1" class="form-label">Your message</label>
+        <textarea class="form-control" id="message" rows="3" style="resize: none;"></textarea>
+       </div>
+
+       <button class="formbtn" onclick="sendMail()">Submit</button>
+     </div>
+  </div>
+</div>
+
+  <!-- Footer Start -->
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <!-- About Column -->
+            <div class="col-lg-4 col-md-6">
+                <h5>About Me</h5>
+                <p class="mb-3">I'm a passionate developer creating beautiful and functional web experiences. Let's build something amazing together!</p>
+                <div class="social-links">
+                    <a href="https://github.com/cee-cee076" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://wa.me/+2348093051431" aria-label="LinkedIn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://x.com/that_ceecee?s=21" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/that_ceecee?igsh=MW0xeW5sYmFteWNnOQ%3D%3D&utm_source=qr" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <!-- Quick Links Column -->
+            <div class="col-lg-2 col-md-6">
+                <h5>Quick Links</h5>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Aboutt</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Info Column -->
+            <div class="col-lg-3 col-md-6">
+                <h5>Contact Info</h5>
+                <ul class="contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Lagos, NG 10001</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:ozurumbacaleb3@gmail.com">ozurumbacaleb3@gmail.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+234 8093051431</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Newsletter Column -->
+            <div class="col-lg-3 col-md-6">
+                <h5>Newsletter</h5>
+                <p>Subscribe for updates and exclusive content.</p>
+                <form class="newsletter-form">
+                    <div class="input-group">
+                        <input type="email" class="form-control newsletter-input" placeholder="Your email" required>
+                        <button class="btn btn-subscribe" type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="row">
+                <div class="col-12">
+                    <p class="mb-0">&copy; 2024 Cee Cee. All rights reserved. | Designed with <i class="fas fa-heart"></i> by Cee Cee</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
